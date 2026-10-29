@@ -39,11 +39,9 @@ class ReproductionTests(unittest.TestCase):
             self.assertEqual(int(row['patients']), 76)
             self.assertAlmostEqual(float(row['estimate']), 282/397)
             self.assertAlmostEqual(float(summary['measurement_equation5', 'fixed']['estimate']), 231/424)
-            self.assertAlmostEqual(float(summary['measurement_equation5', 'react']['estimate']), 251/424)
-            self.assertAlmostEqual(float(summary['measurement_equation5', 'oracle']['estimate']), 400/424)
+            self.assertEqual({key[1] for key in summary}, {'qwen3.5-plus', 'fixed'})
             trust = json.loads((Path(temp) / 'trust.json').read_text())
             self.assertAlmostEqual(trust['auroc'], .8745485947558487)
-            self.assertAlmostEqual(trust['mllm_judge_auroc_archived_labels'], .8054976111970931)
 
     def test_test_labels_do_not_affect_calibration(self):
         with tempfile.TemporaryDirectory() as temp:

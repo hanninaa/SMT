@@ -135,67 +135,7 @@ def main():
         add('end_to_end_equation5', model, parsed, 'patient_id',
             lambda r: int(r['hit']) * measurement_hit(lookup[(r['patient_id'], r['target'])]))
     add('measurement_equation5', 'fixed', test, 'patient_id', measurement_hit)
-    oracle = rows(source / 't4_oracle_phys.csv')
-    if {(r['patient_id'], r['nodule_idx']) for r in oracle} != set(lookup):
-        raise ValueError('Fixed and oracle cohorts differ')
-    add('measurement_equation5', 'oracle', oracle, 'patient_id', lambda r: boolean(r['posc']) and bool(r['feret_mm']) and abs(float(r['feret_mm'])-float(r['gt_mm'])) <= tolerance(float(r['gt_mm'])))
-    for path in sorted(source.glob('breast_armc_*.csv')):
-        cohort = rows(path)
-        parsed = [r for r in cohort if boolean(r['parsed'])]
-        model = path.stem[len('breast_armc_'):]
-        add('breast_selection_parsed', model, parsed, 'target_patient', lambda r: int(r['hit']))
-        add('breast_selection_all', model, cohort, 'target_patient',
-            lambda r: int(r['hit']) if boolean(r['parsed']) else 0)
-    react = rows(source / 'react_measurements.csv')
-    add('measurement_equation5', 'react', react, 'patient_id', measurement_hit)
-    for label, low, high in [('lt5', 0, 5), ('5to13', 5, 13), ('ge13', 13, float('inf'))]:
-        cohort = [r for r in test if low <= float(r['gt_mm']) < high]
-        add('size_tms', label, cohort, 'patient_id', measurement_hit)
-        add('size_posc', label, cohort, 'patient_id', lambda r: boolean(r['final_posc']))
-        located = [r for r in cohort if boolean(r['final_posc']) and r['feret_mm']]
-        add('size_mae_mm', label, located, 'patient_id', lambda r: abs(float(r['feret_mm'])-float(r['gt_mm'])))
-    # Baselines use the exact same query keys as the headline model.
-    queries = rows(source / 'closed_queries.csv')
-    attrs = {(r['patient_id'], r['nodule_idx']): r for r in rows(source / 'nodule_attributes.csv')}
-    for model, file, prefix in [('largest', 'nodule_attributes.csv', ''),
-                                ('frozen_resnet18', 'clf_attrs_test.csv', 'clf_'),
-                                ('independent_qwen', 'qwen_attrs_pilot.csv', 'mllm_'),
-                                ('independent_gemini', 'gemini_attrs_pilot.csv', 'mllm_'),
-                                ('uniform_random', '', '')]:
-        predictions = {(r['patient_id'], r['nodule_idx']): r for r in rows(source / file)} if file else {}
-        evaluated = []
-        for query in queries:
-            candidates = query['candidate_nodule_idxs'].split('|')
-            if model == 'uniform_random':
-                winners = candidates
-            else:
-                column = 'diam_mm' if model == 'largest' else prefix + query['attribute']
-                if any(not predictions.get((query['patient_id'], c), {}).get(column, '') for c in candidates):
-                    continue
-                values = {c: float(predictions[(query['patient_id'], c)][column]) for c in candidates}
-                best = max(values.values()) if model == 'largest' or query['pole'] == 'max' else min(values.values())
-                winners = [c for c, v in values.items() if v == best]
-            hit = float(query['target_nodule_idx'] in winners) / len(winners)
-            trusted_target = measurement_hit(lookup[(query['patient_id'], query['target_nodule_idx'])])
-            evaluated.append(dict(patient_id=query['patient_id'], hit=hit, e2e=hit * trusted_target,
-                                  attribute=query['attribute']))
-        add('baseline_selection', model, evaluated, 'patient_id', lambda r: r['hit'])
-        add('baseline_end_to_end', model, evaluated, 'patient_id', lambda r: r['e2e'])
-        if model.startswith('independent'):
-            for attribute in sorted({r['attribute'] for r in evaluated}):
-                add('prompt_ablation', model + ':' + attribute,
-                    [r for r in evaluated if r['attribute'] == attribute], 'patient_id', lambda r: r['hit'])
-    specialist = rows(source / 'specialist_preds.csv')
-    add('baseline_selection', 'finetuned_resnet18', specialist, 'patient_id', lambda r: float(r['hit']))
-    add('baseline_end_to_end', 'finetuned_resnet18', specialist, 'patient_id', lambda r: float(r['e2e']))
     trust = gate_scores(measurements)
-    judge = rows(source / 'judge_qwen3.5-plus.csv')
-    judge_keys = {(r['patient_id'], r['nodule_idx']) for r in judge}
-    if judge_keys != set(lookup):
-        raise ValueError('Trust judge and measurement cohorts differ')
-    trust['mllm_judge_auroc_archived_labels'] = auroc(
-        np.array([numeric(r['score']) for r in judge]),
-        np.array([boolean(lookup[(r['patient_id'], r['nodule_idx'])]['trusted']) for r in judge], dtype=int))
     args.output.mkdir(parents=True, exist_ok=True)
     with (args.output / 'summary.csv').open('w') as handle:
         writer = csv.DictWriter(handle, fieldnames=list(summary[0]), lineterminator="\n")
@@ -206,7 +146,7 @@ def main():
                               for p in sorted(source.glob('*.csv'))})
     (args.output / 'provenance.json').write_text(json.dumps(provenance, indent=2) + '\n')
     for r in summary:
-        if r['section'] in {'selection_parsed', 'measurement_equation5', 'breast_selection_parsed'}:
+        if r['section'] in {'selection_parsed', 'measurement_equation5'}:
             print(f"{r['section']:25} {r['model']:30} n={r['n']:4} "
                   f"{100*r['estimate']:.1f}% [{100*r['ci_low']:.1f}, {100*r['ci_high']:.1f}]")
     print(f"Trust AUROC: {trust['auroc']:.3f}; outputs: {args.output}")

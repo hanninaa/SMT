@@ -55,21 +55,9 @@ The original code contains HTTP clients, not the deployed inference-server imple
 python project/study/select_and_measure/s2_measure.py LIDC-IDRI-XXXX
 # After verifying service responses, run the complete frozen cohort:
 python project/study/select_and_measure/s2_measure.py
-python project/study/select_and_measure/t4_oracle_phys.py
 ```
 
-Replace `LIDC-IDRI-XXXX` with an actual ID from `benchmark/measurement_cohort.csv`. The single-patient command writes the normal output CSV, so it is a smoke run, not an append operation. The full run overwrites it. The oracle receives the reference box and is an upper bound, not a deployed localization method.
-
-ReAct comparison, after data rendering:
-
-```bash
-python project/study/select_and_measure/build_phys_react_input.py
-python project/toolkit/run_controller_batch.py \
-  --controller react \
-  --input-csv project/study/select_and_measure/phys_baseline_input.csv \
-  --output-jsonl project/study/select_and_measure/react_phys.jsonl \
-  --workers 1 --resume
-```
+Replace `LIDC-IDRI-XXXX` with an actual ID from `benchmark/measurement_cohort.csv`. The single-patient command writes the normal output CSV, so it is a smoke run, not an append operation. The full run overwrites it.
 
 ## Stage 3: calibration
 
@@ -83,10 +71,4 @@ python reproduce/calibrate_gate.py \
 
 Test measurements must include the exact frozen test cohort; the script never uses their labels to select its threshold. For reported numerical replay, run `python reproduce/replay.py` against `results/inputs/`.
 
-## Other baselines and breast transfer
-
-- `selection_v1/b4_classifier.py` and `b4_finetune.py` implement frozen/fine-tuned ResNet-18 attribute baselines. Set `RESNET18_BACKBONE` to a local pretrained checkpoint directory supported by `AutoModelForImageClassification`. GPU is selected as `cuda:0` in these research scripts.
-- `selection_v1/run_pilot_attrs.py` implements independent attribute scoring. It is retained as a research baseline; the exact query-level evaluation is available in the numerical replay.
-- CBIS-DDSM: prepare `Breast/csv/` and `Breast/jpeg/`. Run `project/study/cross_organ/build_breast_queries.py`, then `breast_armc_select.py --workers 4` with your model environment set. The query builder resolves image crops using `dicom_info.csv` to avoid feeding ROI masks. Verify that it produces 332 queries; archive predictions are included for immediate Table 5 replay.
-
-No images, segmentation-server weights, model account credentials or trained ResNet checkpoints are included. The original service checkpoint identifiers were not recorded in this workspace; exact pixel-level fresh-inference reproduction remains limited by that missing provenance.
+No images, segmentation-server weights or model account credentials are included. The original service checkpoint identifiers were not recorded in this workspace; exact pixel-level fresh-inference reproduction remains limited by that missing provenance.

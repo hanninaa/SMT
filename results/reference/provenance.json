@@ -2,22 +2,7 @@
   "seed": 0,
   "bootstrap": 2000,
   "inputs": {
-    "armc_gemini-3.1-pro-preview_test.csv": "b02ac751a916cb531e0ff6074ea78e11adbeba7c19008263bea799e2bb318299",
-    "armc_gpt-5.4-2026-03-05_test.csv": "b80d106b387e210dd177c92670c8fb6c53a56d25c8b594785d45bb246e2e23d9",
-    "armc_qwen3-vl-235b-a22b-thinking_test.csv": "2ea30f39e9ab1770c1437abf12a7dd264c9a3b3d5458a8a00a7c5de827546dc4",
     "armc_qwen3.5-plus_test.csv": "1af5515cf8562b7ead7f08e258e09b4527576e568eb6ab510ddcca038a33f528",
-    "armc_qwen3.6-27b_test.csv": "ab2f80317cc9333233f94470e46d854c1eb36502e3a458d8f91f662815db5f2a",
-    "breast_armc_gemini-3.1-pro-preview.csv": "51b5fd1864842073a9a39fa0f1d6f95f29d4d1ff15a69dc86cad28982a74a02c",
-    "breast_armc_qwen3.5-plus.csv": "f79c0d8fd4f1b9a32045fa1d0ee5ad40a0eb2032af3f4fe66e9f188609b51499",
-    "clf_attrs_test.csv": "e12a960d59d0248de0e543cfc7450c8382a0c6c66e001b4176b89d72dc7b0696",
-    "closed_queries.csv": "2e7b7baf5aa7a811f584e5feedaa05221256c3ef0a3ccae836b2553c2bedc43f",
-    "gemini_attrs_pilot.csv": "a4c3c009fcadf5fe4a43cb99c2b5f2619e73ea36591d9f19279457e3ccd40249",
-    "judge_qwen3.5-plus.csv": "256c072e82d1623bb59a37730e540d68e62e88411ea9104f87955c1ae3ab0961",
-    "nodule_attributes.csv": "ec4f4c9a8a55264d32bd352d7094ca84f1bd0e14ac24d0cefdbd3b9fefc8de1c",
-    "qwen_attrs_pilot.csv": "e3f127a948e6d083b715a53bb02c3ce5d191cba6f492f717c93af6ff46d4c135",
-    "react_measurements.csv": "2658d714f841ba568d9fa3ed6cc15385d76692d0f84c06a3dca7e84aeb709532",
-    "s2_measurements.csv": "f59264a9e919aa1b1bc2759ff8360898ba866738eb3bb98fcf5d9d808ad8092b",
-    "specialist_preds.csv": "123ec6b61be099d1bd33cd92a355c52648881f4a5531701e18a372780f3e63f7",
-    "t4_oracle_phys.csv": "2b7203c1b8574985655eccf3b74fa05cff056aeb18f3a6fa5701d6ede6983f9b"
+    "s2_measurements.csv": "f59264a9e919aa1b1bc2759ff8360898ba866738eb3bb98fcf5d9d808ad8092b"
   }
 }

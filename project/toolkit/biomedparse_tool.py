@@ -33,7 +33,7 @@ import requests
 from PIL import Image, ImageDraw
 from qwen_agent.tools import TOOL_REGISTRY
 from qwen_agent.tools.base import BaseTool, register_tool
-from .measurement_toolbox_mcp import compute_continuation_score as _compute_gate_score
+from .bbox_quality import compute_continuation_score as _compute_gate_score
 
 
 BIOMEDPARSE_BASE_URL = os.getenv("BIOMEDPARSE_BASE_URL", "http://127.0.0.1:6061")

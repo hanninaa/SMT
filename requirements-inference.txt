@@ -1,19 +1,9 @@
-# Inferred source dependencies; full image inference is not clean-environment validated.
-# Use a separate environment from the lightweight numerical replay if needed.
+# Main pipeline only; full inference environment is not yet validated.
 numpy
-pandas
 scipy
 Pillow
-matplotlib
-opencv-python
 pydicom
 pylidc
 requests
 openai
 qwen-agent
-torch
-torchvision
-transformers
-qwen-vl-utils
-ultralytics
-zai-sdk

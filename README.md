@@ -22,18 +22,14 @@ The scripts recompute metrics from the released numerical predictions, refit the
 | Result | Cohort | Recomputed value |
 |---|---|---|
 | Qwen3.5-Plus selection | 397 queries / 76 patients | 71.0% |
-| Gemini-3.1-Pro selection | same 397 queries | 75.6% |
 | Fixed measurement | 424 physical nodules / 142 patients | 54.5% TMS |
-| ReAct measurement | same 424 nodules | 59.2% TMS |
-| Oracle-box measurement | same 424 nodules | 94.3% TMS |
-| Geometric gate / MLLM judge | same 424 nodules | AUROC 0.875 / 0.805 |
-| Breast selection, Gemini / Qwen | 332 queries | 48.2% / 43.1% |
+| Geometric trust gate | same 424 nodules | AUROC 0.875 |
 
-The replay also includes random, largest-nodule and ResNet-18 baselines, end-to-end success, size strata, and independent-scoring prompt ablations. Confidence intervals use 2,000 patient bootstrap resamples, seed 0. See [evaluation notes](docs/EVALUATION.md) for the exact metric conventions and differences within the paper.
+This release contains the main selection → fixed measurement → geometric trust pipeline and its end-to-end evaluation. Confidence intervals use 2,000 patient bootstrap resamples, seed 0. See [evaluation notes](docs/EVALUATION.md) for the exact metric conventions and differences within the paper.
 
 ## Rerun image inference
 
-See [data and inference instructions](docs/INFERENCE.md). Exact public-dataset split, CT series identifiers and the evaluated nodule cohort are in `benchmark/`; no medical images or model weights are redistributed. Full inference requires authorized LIDC-IDRI / CBIS-DDSM data, model API access, and separately deployed BiomedParse and SAM2 services. The service adapters are included; the inference servers and their exact training checkpoints were not present in the original project and are not supplied here.
+See [data and inference instructions](docs/INFERENCE.md). Exact public-dataset split, CT series identifiers and the evaluated nodule cohort are in `benchmark/`; no medical images or model weights are redistributed. Full inference requires authorized LIDC-IDRI data, model API access, and separately deployed BiomedParse and SAM2 services. The service adapters are included; the inference servers and their exact training checkpoints were not present in the original project and are not supplied here.
 
 The lightweight evaluation path above is tested. Full image inference has not been validated in a fresh environment; external services and model versions affect its outputs.
 
@@ -45,7 +41,7 @@ results/inputs/     Numerical predictions; no raw model responses or image paths
 results/reference/  Validated reference outputs
 benchmark/          Public dataset split, CT series and nodule cohort manifests
 project/study/      Data preparation, selection and measurement implementations
-project/toolkit/    Tool adapters, Feret measurement and controller implementations
+project/toolkit/    BiomedParse/SAM2 adapters, Feret measurement and bbox scoring
 docs/               Evaluation conventions and inference instructions
 ```
 
@@ -54,3 +50,7 @@ docs/               Evaluation conventions and inference instructions
 No code license has been assigned in this release. Third-party datasets, models and dependencies remain subject to their own terms. Citation metadata is provided in [CITATION.cff](CITATION.cff).
 
 中文：无需影像、GPU 或 API，即可按上面的命令重算论文核心结果。重新推理需要自行准备原始数据及分割服务。论文不同位置的容差口径差异见 `docs/EVALUATION.md`；代码如实计算，不调整结果以匹配表格。
+
+## Acknowledgements
+
+Our exploration of tool-augmented visual reasoning for medical images was inspired by [Ophiuchus](https://proceedings.mlr.press/v306/jiang26bd.html). See its [repository](https://github.com/SII-zyj/Ophiuchus) for the original framework.
