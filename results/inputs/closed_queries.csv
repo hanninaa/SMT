@@ -1,0 +1,398 @@
+patient_id,split,attribute,pole,query_text,target_nodule_idx,candidate_nodule_idxs,n_candidates,margin
+p_143280a5d8489422,test,malignancy,max,the nodule that looks most likely to be malignant,1,1|2|3,3,1.0
+p_143280a5d8489422,test,spiculation,max,the most spiculated nodule,1,1|2|3,3,1.0
+p_143280a5d8489422,test,margin,max,"the nodule with the sharpest, best-defined margin",3,1|2|3,3,1.0
+p_143280a5d8489422,test,margin,min,the nodule with the most poorly-defined margin,1,1|2|3,3,1.0
+p_143280a5d8489422,test,subtlety,max,"the most obvious, easily-seen nodule",1,1|2|3,3,1.0
+p_143280a5d8489422,test,texture,min,the most ground-glass / non-solid nodule,1,1|2|3,3,1.0
+p_3aff9e456324266f,test,margin,max,"the nodule with the sharpest, best-defined margin",1,0|1,2,1.5
+p_3aff9e456324266f,test,margin,min,the nodule with the most poorly-defined margin,0,0|1,2,1.5
+p_3aff9e456324266f,test,sphericity,max,the roundest nodule,0,0|1,2,1.0
+p_3aff9e456324266f,test,sphericity,min,the most elongated / linear nodule,1,0|1,2,1.0
+p_3aff9e456324266f,test,texture,max,the most solid nodule,1,0|1,2,1.5
+p_3aff9e456324266f,test,texture,min,the most ground-glass / non-solid nodule,0,0|1,2,1.5
+p_23aa82a5409e626e,test,spiculation,max,the most spiculated nodule,5,0|1|3|4|5,5,2.5
+p_23aa82a5409e626e,test,margin,min,the nodule with the most poorly-defined margin,5,0|1|3|4|5,5,1.0
+p_995c3852af3083c0,test,malignancy,max,the nodule that looks most likely to be malignant,2,0|1|2,3,3.0
+p_995c3852af3083c0,test,spiculation,max,the most spiculated nodule,2,0|1|2,3,1.0
+p_995c3852af3083c0,test,lobulation,max,the most lobulated nodule,2,0|1|2,3,3.5
+p_995c3852af3083c0,test,margin,min,the nodule with the most poorly-defined margin,2,0|1|2,3,1.0
+p_995c3852af3083c0,test,sphericity,min,the most elongated / linear nodule,0,0|1|2,3,1.0
+p_995c3852af3083c0,test,subtlety,max,"the most obvious, easily-seen nodule",2,0|1|2,3,1.0
+p_52be300166f81cf2,test,subtlety,max,"the most obvious, easily-seen nodule",1,1|2,2,1.0
+p_52be300166f81cf2,test,subtlety,min,"the most subtle, hard-to-detect nodule",2,1|2,2,1.0
+p_553892b2576c429b,test,malignancy,max,the nodule that looks most likely to be malignant,1,0|1,2,1.0
+p_553892b2576c429b,test,malignancy,min,the nodule that looks most likely to be benign,0,0|1,2,1.0
+p_553892b2576c429b,test,lobulation,max,the most lobulated nodule,1,0|1,2,3.0
+p_553892b2576c429b,test,lobulation,min,the nodule with no lobulation,0,0|1,2,3.0
+p_553892b2576c429b,test,sphericity,max,the roundest nodule,0,0|1,2,1.0
+p_553892b2576c429b,test,sphericity,min,the most elongated / linear nodule,1,0|1,2,1.0
+p_6a2b5e6fa13be80a,test,spiculation,max,the most spiculated nodule,1,0|1|2,3,1.0
+p_6a2b5e6fa13be80a,test,lobulation,max,the most lobulated nodule,1,0|1|2,3,1.0
+p_6a2b5e6fa13be80a,test,lobulation,min,the nodule with no lobulation,2,0|1|2,3,1.0
+p_6a2b5e6fa13be80a,test,texture,min,the most ground-glass / non-solid nodule,2,0|1|2,3,1.0
+p_56663531ab00446f,test,spiculation,max,the most spiculated nodule,0,0|2,2,1.5
+p_56663531ab00446f,test,spiculation,min,"the nodule with the smoothest, non-spiculated border",2,0|2,2,1.5
+p_56663531ab00446f,test,margin,max,"the nodule with the sharpest, best-defined margin",0,0|2,2,1.5
+p_56663531ab00446f,test,margin,min,the nodule with the most poorly-defined margin,2,0|2,2,1.5
+p_56663531ab00446f,test,subtlety,max,"the most obvious, easily-seen nodule",2,0|2,2,2.5
+p_56663531ab00446f,test,subtlety,min,"the most subtle, hard-to-detect nodule",0,0|2,2,2.5
+p_1704067e276bed2b,test,malignancy,max,the nodule that looks most likely to be malignant,1,1|3,2,2.0
+p_1704067e276bed2b,test,malignancy,min,the nodule that looks most likely to be benign,3,1|3,2,2.0
+p_1704067e276bed2b,test,spiculation,max,the most spiculated nodule,1,1|3,2,2.5
+p_1704067e276bed2b,test,spiculation,min,"the nodule with the smoothest, non-spiculated border",3,1|3,2,2.5
+p_1704067e276bed2b,test,lobulation,max,the most lobulated nodule,1,1|3,2,2.0
+p_1704067e276bed2b,test,lobulation,min,the nodule with no lobulation,3,1|3,2,2.0
+p_1704067e276bed2b,test,margin,max,"the nodule with the sharpest, best-defined margin",1,1|3,2,1.0
+p_1704067e276bed2b,test,margin,min,the nodule with the most poorly-defined margin,3,1|3,2,1.0
+p_1704067e276bed2b,test,subtlety,max,"the most obvious, easily-seen nodule",1,1|3,2,2.0
+p_1704067e276bed2b,test,subtlety,min,"the most subtle, hard-to-detect nodule",3,1|3,2,2.0
+p_1704067e276bed2b,test,texture,max,the most solid nodule,1,1|3,2,3.0
+p_1704067e276bed2b,test,texture,min,the most ground-glass / non-solid nodule,3,1|3,2,3.0
+p_fce9bde5a357f6b4,test,margin,max,"the nodule with the sharpest, best-defined margin",0,0|1,2,2.0
+p_fce9bde5a357f6b4,test,margin,min,the nodule with the most poorly-defined margin,1,0|1,2,2.0
+p_fce9bde5a357f6b4,test,subtlety,max,"the most obvious, easily-seen nodule",0,0|1,2,1.5
+p_fce9bde5a357f6b4,test,subtlety,min,"the most subtle, hard-to-detect nodule",1,0|1,2,1.5
+p_fce9bde5a357f6b4,test,texture,max,the most solid nodule,0,0|1,2,3.5
+p_fce9bde5a357f6b4,test,texture,min,the most ground-glass / non-solid nodule,1,0|1,2,3.5
+p_894be67453d17de4,test,malignancy,max,the nodule that looks most likely to be malignant,3,0|1|3,3,1.0
+p_894be67453d17de4,test,spiculation,max,the most spiculated nodule,3,0|1|3,3,1.0
+p_894be67453d17de4,test,lobulation,min,the nodule with no lobulation,0,0|1|3,3,1.5
+p_1e6fa4dd4f1f1e1a,test,malignancy,max,the nodule that looks most likely to be malignant,1,0|1,2,1.0
+p_1e6fa4dd4f1f1e1a,test,malignancy,min,the nodule that looks most likely to be benign,0,0|1,2,1.0
+p_1e6fa4dd4f1f1e1a,test,spiculation,max,the most spiculated nodule,1,0|1,2,4.0
+p_1e6fa4dd4f1f1e1a,test,spiculation,min,"the nodule with the smoothest, non-spiculated border",0,0|1,2,4.0
+p_1e6fa4dd4f1f1e1a,test,lobulation,max,the most lobulated nodule,1,0|1,2,1.0
+p_1e6fa4dd4f1f1e1a,test,lobulation,min,the nodule with no lobulation,0,0|1,2,1.0
+p_92f3f7c9bb90cf40,test,malignancy,max,the nodule that looks most likely to be malignant,0,0|1|2,3,1.0
+p_92f3f7c9bb90cf40,test,malignancy,min,the nodule that looks most likely to be benign,1,0|1|2,3,1.0
+p_92f3f7c9bb90cf40,test,margin,max,"the nodule with the sharpest, best-defined margin",1,0|1|2,3,1.0
+p_92f3f7c9bb90cf40,test,subtlety,max,"the most obvious, easily-seen nodule",1,0|1|2,3,1.0
+p_92f3f7c9bb90cf40,test,texture,max,the most solid nodule,1,0|1|2,3,3.0
+p_3cf7d4a50693cd9f,test,malignancy,max,the nodule that looks most likely to be malignant,2,0|2,2,1.0
+p_3cf7d4a50693cd9f,test,malignancy,min,the nodule that looks most likely to be benign,0,0|2,2,1.0
+p_3cf7d4a50693cd9f,test,margin,max,"the nodule with the sharpest, best-defined margin",2,0|2,2,1.0
+p_3cf7d4a50693cd9f,test,margin,min,the nodule with the most poorly-defined margin,0,0|2,2,1.0
+p_eec0c3d8b619d717,test,lobulation,max,the most lobulated nodule,0,0|1,2,1.0
+p_eec0c3d8b619d717,test,lobulation,min,the nodule with no lobulation,1,0|1,2,1.0
+p_eec0c3d8b619d717,test,margin,max,"the nodule with the sharpest, best-defined margin",1,0|1,2,1.0
+p_eec0c3d8b619d717,test,margin,min,the nodule with the most poorly-defined margin,0,0|1,2,1.0
+p_eec0c3d8b619d717,test,sphericity,max,the roundest nodule,0,0|1,2,2.0
+p_eec0c3d8b619d717,test,sphericity,min,the most elongated / linear nodule,1,0|1,2,2.0
+p_eec0c3d8b619d717,test,texture,max,the most solid nodule,1,0|1,2,2.0
+p_eec0c3d8b619d717,test,texture,min,the most ground-glass / non-solid nodule,0,0|1,2,2.0
+p_684cb5fb54e5cf83,test,spiculation,max,the most spiculated nodule,2,0|2,2,1.0
+p_684cb5fb54e5cf83,test,spiculation,min,"the nodule with the smoothest, non-spiculated border",0,0|2,2,1.0
+p_684cb5fb54e5cf83,test,sphericity,max,the roundest nodule,0,0|2,2,1.0
+p_684cb5fb54e5cf83,test,sphericity,min,the most elongated / linear nodule,2,0|2,2,1.0
+p_684cb5fb54e5cf83,test,subtlety,max,"the most obvious, easily-seen nodule",2,0|2,2,3.0
+p_684cb5fb54e5cf83,test,subtlety,min,"the most subtle, hard-to-detect nodule",0,0|2,2,3.0
+p_684cb5fb54e5cf83,test,texture,max,the most solid nodule,2,0|2,2,2.0
+p_684cb5fb54e5cf83,test,texture,min,the most ground-glass / non-solid nodule,0,0|2,2,2.0
+p_a5ac7a42c099416a,test,sphericity,max,the roundest nodule,1,0|1,2,2.0
+p_a5ac7a42c099416a,test,sphericity,min,the most elongated / linear nodule,0,0|1,2,2.0
+p_a5ac7a42c099416a,test,subtlety,max,"the most obvious, easily-seen nodule",1,0|1,2,1.5
+p_a5ac7a42c099416a,test,subtlety,min,"the most subtle, hard-to-detect nodule",0,0|1,2,1.5
+p_876201d8287c4617,test,sphericity,max,the roundest nodule,4,0|1|3|4,4,1.0
+p_876201d8287c4617,test,texture,min,the most ground-glass / non-solid nodule,3,0|1|3|4,4,1.5
+p_18fa194cb9456f29,test,lobulation,max,the most lobulated nodule,1,1|2,2,1.0
+p_18fa194cb9456f29,test,lobulation,min,the nodule with no lobulation,2,1|2,2,1.0
+p_18fa194cb9456f29,test,sphericity,max,the roundest nodule,1,1|2,2,2.0
+p_18fa194cb9456f29,test,sphericity,min,the most elongated / linear nodule,2,1|2,2,2.0
+p_fe04528ca403a5f8,test,margin,min,the nodule with the most poorly-defined margin,1,1|2|4,3,1.0
+p_fe04528ca403a5f8,test,sphericity,min,the most elongated / linear nodule,1,1|2|4,3,2.0
+p_fe04528ca403a5f8,test,subtlety,min,"the most subtle, hard-to-detect nodule",1,1|2|4,3,1.0
+p_8de34ed01d3880cd,test,malignancy,max,the nodule that looks most likely to be malignant,0,0|1,2,1.0
+p_8de34ed01d3880cd,test,malignancy,min,the nodule that looks most likely to be benign,1,0|1,2,1.0
+p_8de34ed01d3880cd,test,spiculation,max,the most spiculated nodule,1,0|1,2,1.0
+p_8de34ed01d3880cd,test,spiculation,min,"the nodule with the smoothest, non-spiculated border",0,0|1,2,1.0
+p_8de34ed01d3880cd,test,lobulation,max,the most lobulated nodule,1,0|1,2,1.0
+p_8de34ed01d3880cd,test,lobulation,min,the nodule with no lobulation,0,0|1,2,1.0
+p_8de34ed01d3880cd,test,margin,max,"the nodule with the sharpest, best-defined margin",1,0|1,2,1.0
+p_8de34ed01d3880cd,test,margin,min,the nodule with the most poorly-defined margin,0,0|1,2,1.0
+p_8de34ed01d3880cd,test,sphericity,max,the roundest nodule,1,0|1,2,1.0
+p_8de34ed01d3880cd,test,sphericity,min,the most elongated / linear nodule,0,0|1,2,1.0
+p_a07ae23975f58eb1,test,malignancy,max,the nodule that looks most likely to be malignant,1,0|1,2,2.0
+p_a07ae23975f58eb1,test,malignancy,min,the nodule that looks most likely to be benign,0,0|1,2,2.0
+p_a07ae23975f58eb1,test,lobulation,max,the most lobulated nodule,1,0|1,2,2.0
+p_a07ae23975f58eb1,test,lobulation,min,the nodule with no lobulation,0,0|1,2,2.0
+p_65bd85cc526e08a6,test,lobulation,max,the most lobulated nodule,0,0|1,2,1.0
+p_65bd85cc526e08a6,test,lobulation,min,the nodule with no lobulation,1,0|1,2,1.0
+p_101150599a87fcd9,test,malignancy,max,the nodule that looks most likely to be malignant,1,0|1,2,1.5
+p_101150599a87fcd9,test,malignancy,min,the nodule that looks most likely to be benign,0,0|1,2,1.5
+p_101150599a87fcd9,test,spiculation,max,the most spiculated nodule,1,0|1,2,2.5
+p_101150599a87fcd9,test,spiculation,min,"the nodule with the smoothest, non-spiculated border",0,0|1,2,2.5
+p_101150599a87fcd9,test,lobulation,max,the most lobulated nodule,1,0|1,2,2.0
+p_101150599a87fcd9,test,lobulation,min,the nodule with no lobulation,0,0|1,2,2.0
+p_101150599a87fcd9,test,margin,max,"the nodule with the sharpest, best-defined margin",0,0|1,2,1.5
+p_101150599a87fcd9,test,margin,min,the nodule with the most poorly-defined margin,1,0|1,2,1.5
+p_101150599a87fcd9,test,sphericity,max,the roundest nodule,0,0|1,2,2.0
+p_101150599a87fcd9,test,sphericity,min,the most elongated / linear nodule,1,0|1,2,2.0
+p_101150599a87fcd9,test,subtlety,max,"the most obvious, easily-seen nodule",1,0|1,2,2.0
+p_101150599a87fcd9,test,subtlety,min,"the most subtle, hard-to-detect nodule",0,0|1,2,2.0
+p_378c57d7c77ec23d,test,lobulation,min,the nodule with no lobulation,1,0|1|2,3,1.0
+p_536946529cddb7b0,test,spiculation,max,the most spiculated nodule,0,0|1,2,1.0
+p_536946529cddb7b0,test,spiculation,min,"the nodule with the smoothest, non-spiculated border",1,0|1,2,1.0
+p_536946529cddb7b0,test,sphericity,max,the roundest nodule,0,0|1,2,1.0
+p_536946529cddb7b0,test,sphericity,min,the most elongated / linear nodule,1,0|1,2,1.0
+p_be943d8725e28fc0,test,malignancy,max,the nodule that looks most likely to be malignant,4,0|4,2,2.0
+p_be943d8725e28fc0,test,malignancy,min,the nodule that looks most likely to be benign,0,0|4,2,2.0
+p_be943d8725e28fc0,test,spiculation,max,the most spiculated nodule,4,0|4,2,2.5
+p_be943d8725e28fc0,test,spiculation,min,"the nodule with the smoothest, non-spiculated border",0,0|4,2,2.5
+p_be943d8725e28fc0,test,lobulation,max,the most lobulated nodule,4,0|4,2,2.5
+p_be943d8725e28fc0,test,lobulation,min,the nodule with no lobulation,0,0|4,2,2.5
+p_be943d8725e28fc0,test,margin,max,"the nodule with the sharpest, best-defined margin",4,0|4,2,1.0
+p_be943d8725e28fc0,test,margin,min,the nodule with the most poorly-defined margin,0,0|4,2,1.0
+p_be943d8725e28fc0,test,subtlety,max,"the most obvious, easily-seen nodule",4,0|4,2,2.0
+p_be943d8725e28fc0,test,subtlety,min,"the most subtle, hard-to-detect nodule",0,0|4,2,2.0
+p_be943d8725e28fc0,test,texture,max,the most solid nodule,4,0|4,2,4.0
+p_be943d8725e28fc0,test,texture,min,the most ground-glass / non-solid nodule,0,0|4,2,4.0
+p_abb20c110d54f981,test,lobulation,min,the nodule with no lobulation,4,0|3|4,3,1.0
+p_abb20c110d54f981,test,margin,max,"the nodule with the sharpest, best-defined margin",0,0|3|4,3,1.0
+p_abb20c110d54f981,test,sphericity,max,the roundest nodule,0,0|3|4,3,1.5
+p_3bf42352db0b6bff,test,malignancy,max,the nodule that looks most likely to be malignant,1,0|1,2,1.0
+p_3bf42352db0b6bff,test,malignancy,min,the nodule that looks most likely to be benign,0,0|1,2,1.0
+p_52b3cc538c2e5db4,test,lobulation,max,the most lobulated nodule,1,0|1,2,1.0
+p_52b3cc538c2e5db4,test,lobulation,min,the nodule with no lobulation,0,0|1,2,1.0
+p_52b3cc538c2e5db4,test,margin,max,"the nodule with the sharpest, best-defined margin",0,0|1,2,1.0
+p_52b3cc538c2e5db4,test,margin,min,the nodule with the most poorly-defined margin,1,0|1,2,1.0
+p_b25c281ab81f2891,test,malignancy,max,the nodule that looks most likely to be malignant,3,0|2|3,3,1.5
+p_b25c281ab81f2891,test,spiculation,max,the most spiculated nodule,3,0|2|3,3,2.0
+p_b25c281ab81f2891,test,spiculation,min,"the nodule with the smoothest, non-spiculated border",2,0|2|3,3,1.0
+p_b25c281ab81f2891,test,lobulation,min,the nodule with no lobulation,2,0|2|3,3,1.0
+p_b25c281ab81f2891,test,margin,max,"the nodule with the sharpest, best-defined margin",2,0|2|3,3,2.0
+p_b25c281ab81f2891,test,sphericity,max,the roundest nodule,2,0|2|3,3,1.5
+p_b25c281ab81f2891,test,subtlety,min,"the most subtle, hard-to-detect nodule",2,0|2|3,3,1.5
+p_eddb05541dd0789f,test,malignancy,max,the nodule that looks most likely to be malignant,2,0|1|2,3,1.5
+p_eddb05541dd0789f,test,malignancy,min,the nodule that looks most likely to be benign,0,0|1|2,3,1.5
+p_eddb05541dd0789f,test,spiculation,max,the most spiculated nodule,2,0|1|2,3,1.0
+p_eddb05541dd0789f,test,lobulation,max,the most lobulated nodule,2,0|1|2,3,2.0
+p_eddb05541dd0789f,test,margin,min,the nodule with the most poorly-defined margin,2,0|1|2,3,2.5
+p_eddb05541dd0789f,test,sphericity,min,the most elongated / linear nodule,2,0|1|2,3,1.0
+p_eddb05541dd0789f,test,texture,min,the most ground-glass / non-solid nodule,2,0|1|2,3,1.0
+p_11d43b2611d4c202,test,malignancy,min,the nodule that looks most likely to be benign,3,0|1|3|4|5,5,2.0
+p_11d43b2611d4c202,test,margin,min,the nodule with the most poorly-defined margin,1,0|1|3|4|5,5,1.0
+p_0174b4c5351683b8,test,malignancy,max,the nodule that looks most likely to be malignant,0,0|1,2,2.0
+p_0174b4c5351683b8,test,malignancy,min,the nodule that looks most likely to be benign,1,0|1,2,2.0
+p_0174b4c5351683b8,test,lobulation,max,the most lobulated nodule,0,0|1,2,1.5
+p_0174b4c5351683b8,test,lobulation,min,the nodule with no lobulation,1,0|1,2,1.5
+p_0174b4c5351683b8,test,sphericity,max,the roundest nodule,0,0|1,2,1.0
+p_0174b4c5351683b8,test,sphericity,min,the most elongated / linear nodule,1,0|1,2,1.0
+p_0174b4c5351683b8,test,subtlety,max,"the most obvious, easily-seen nodule",0,0|1,2,3.0
+p_0174b4c5351683b8,test,subtlety,min,"the most subtle, hard-to-detect nodule",1,0|1,2,3.0
+p_d320cd4da6c9dbc5,test,sphericity,max,the roundest nodule,0,0|2,2,1.5
+p_d320cd4da6c9dbc5,test,sphericity,min,the most elongated / linear nodule,2,0|2,2,1.5
+p_0010fb0303d018d1,test,spiculation,max,the most spiculated nodule,2,0|1|2,3,1.0
+p_0010fb0303d018d1,test,margin,min,the nodule with the most poorly-defined margin,2,0|1|2,3,1.5
+p_0010fb0303d018d1,test,sphericity,min,the most elongated / linear nodule,0,0|1|2,3,1.0
+p_0010fb0303d018d1,test,subtlety,min,"the most subtle, hard-to-detect nodule",0,0|1|2,3,1.5
+p_c6bbdf8e0f2060a8,test,sphericity,max,the roundest nodule,1,0|1,2,1.0
+p_c6bbdf8e0f2060a8,test,sphericity,min,the most elongated / linear nodule,0,0|1,2,1.0
+p_758ad016b403f2c9,test,margin,min,the nodule with the most poorly-defined margin,0,0|1|2,3,1.0
+p_52537b77ad792843,test,margin,max,"the nodule with the sharpest, best-defined margin",0,0|1|2,3,2.0
+p_52537b77ad792843,test,sphericity,max,the roundest nodule,1,0|1|2,3,1.0
+p_52537b77ad792843,test,subtlety,max,"the most obvious, easily-seen nodule",1,0|1|2,3,1.0
+p_52537b77ad792843,test,texture,min,the most ground-glass / non-solid nodule,2,0|1|2,3,2.0
+p_b7591c91e628cb35,test,lobulation,max,the most lobulated nodule,2,0|1|2,3,1.0
+p_db270134b0746a0d,test,spiculation,max,the most spiculated nodule,1,1|2,2,1.0
+p_db270134b0746a0d,test,spiculation,min,"the nodule with the smoothest, non-spiculated border",2,1|2,2,1.0
+p_db270134b0746a0d,test,margin,max,"the nodule with the sharpest, best-defined margin",2,1|2,2,1.0
+p_db270134b0746a0d,test,margin,min,the nodule with the most poorly-defined margin,1,1|2,2,1.0
+p_db270134b0746a0d,test,texture,max,the most solid nodule,2,1|2,2,1.0
+p_db270134b0746a0d,test,texture,min,the most ground-glass / non-solid nodule,1,1|2,2,1.0
+p_c7139c65623313d5,test,malignancy,max,the nodule that looks most likely to be malignant,0,0|1,2,1.5
+p_c7139c65623313d5,test,malignancy,min,the nodule that looks most likely to be benign,1,0|1,2,1.5
+p_d5a6a3a10fc38e24,test,malignancy,max,the nodule that looks most likely to be malignant,1,0|1,2,2.0
+p_d5a6a3a10fc38e24,test,malignancy,min,the nodule that looks most likely to be benign,0,0|1,2,2.0
+p_d5a6a3a10fc38e24,test,sphericity,max,the roundest nodule,1,0|1,2,1.0
+p_d5a6a3a10fc38e24,test,sphericity,min,the most elongated / linear nodule,0,0|1,2,1.0
+p_64103f5619c57860,test,malignancy,min,the nodule that looks most likely to be benign,3,0|2|3,3,1.0
+p_64103f5619c57860,test,spiculation,min,"the nodule with the smoothest, non-spiculated border",3,0|2|3,3,1.0
+p_64103f5619c57860,test,lobulation,min,the nodule with no lobulation,3,0|2|3,3,1.0
+p_64103f5619c57860,test,subtlety,min,"the most subtle, hard-to-detect nodule",3,0|2|3,3,1.5
+p_64103f5619c57860,test,texture,max,the most solid nodule,2,0|2|3,3,2.5
+p_64103f5619c57860,test,texture,min,the most ground-glass / non-solid nodule,3,0|2|3,3,1.5
+p_94e7396eb296fea3,test,malignancy,max,the nodule that looks most likely to be malignant,1,0|1,2,2.0
+p_94e7396eb296fea3,test,malignancy,min,the nodule that looks most likely to be benign,0,0|1,2,2.0
+p_94e7396eb296fea3,test,subtlety,max,"the most obvious, easily-seen nodule",0,0|1,2,2.0
+p_94e7396eb296fea3,test,subtlety,min,"the most subtle, hard-to-detect nodule",1,0|1,2,2.0
+p_94e7396eb296fea3,test,texture,max,the most solid nodule,0,0|1,2,2.0
+p_94e7396eb296fea3,test,texture,min,the most ground-glass / non-solid nodule,1,0|1,2,2.0
+p_7f9020570119b67b,test,sphericity,min,the most elongated / linear nodule,5,0|1|2|3|4|5,6,1.0
+p_7f9020570119b67b,test,subtlety,min,"the most subtle, hard-to-detect nodule",0,0|1|2|3|4|5,6,1.5
+p_fcfa5328fbb25459,test,sphericity,max,the roundest nodule,1,0|1,2,1.0
+p_fcfa5328fbb25459,test,sphericity,min,the most elongated / linear nodule,0,0|1,2,1.0
+p_cd726e9da341239e,test,spiculation,max,the most spiculated nodule,1,0|1,2,1.0
+p_cd726e9da341239e,test,spiculation,min,"the nodule with the smoothest, non-spiculated border",0,0|1,2,1.0
+p_705fdd0a5ac33452,test,lobulation,max,the most lobulated nodule,1,1|2,2,1.0
+p_705fdd0a5ac33452,test,lobulation,min,the nodule with no lobulation,2,1|2,2,1.0
+p_705fdd0a5ac33452,test,margin,max,"the nodule with the sharpest, best-defined margin",2,1|2,2,1.0
+p_705fdd0a5ac33452,test,margin,min,the nodule with the most poorly-defined margin,1,1|2,2,1.0
+p_705fdd0a5ac33452,test,sphericity,max,the roundest nodule,2,1|2,2,1.0
+p_705fdd0a5ac33452,test,sphericity,min,the most elongated / linear nodule,1,1|2,2,1.0
+p_08c9a9e10000d4be,test,malignancy,max,the nodule that looks most likely to be malignant,1,0|1,2,1.5
+p_08c9a9e10000d4be,test,malignancy,min,the nodule that looks most likely to be benign,0,0|1,2,1.5
+p_08c9a9e10000d4be,test,spiculation,max,the most spiculated nodule,1,0|1,2,1.0
+p_08c9a9e10000d4be,test,spiculation,min,"the nodule with the smoothest, non-spiculated border",0,0|1,2,1.0
+p_08c9a9e10000d4be,test,lobulation,max,the most lobulated nodule,1,0|1,2,1.0
+p_08c9a9e10000d4be,test,lobulation,min,the nodule with no lobulation,0,0|1,2,1.0
+p_08c9a9e10000d4be,test,margin,max,"the nodule with the sharpest, best-defined margin",0,0|1,2,1.0
+p_08c9a9e10000d4be,test,margin,min,the nodule with the most poorly-defined margin,1,0|1,2,1.0
+p_08c9a9e10000d4be,test,sphericity,max,the roundest nodule,0,0|1,2,1.5
+p_08c9a9e10000d4be,test,sphericity,min,the most elongated / linear nodule,1,0|1,2,1.5
+p_9d34b1db62b04c27,test,malignancy,max,the nodule that looks most likely to be malignant,1,0|1,2,2.0
+p_9d34b1db62b04c27,test,malignancy,min,the nodule that looks most likely to be benign,0,0|1,2,2.0
+p_9d34b1db62b04c27,test,margin,max,"the nodule with the sharpest, best-defined margin",0,0|1,2,2.0
+p_9d34b1db62b04c27,test,margin,min,the nodule with the most poorly-defined margin,1,0|1,2,2.0
+p_9d34b1db62b04c27,test,sphericity,max,the roundest nodule,0,0|1,2,1.0
+p_9d34b1db62b04c27,test,sphericity,min,the most elongated / linear nodule,1,0|1,2,1.0
+p_9d34b1db62b04c27,test,subtlety,max,"the most obvious, easily-seen nodule",0,0|1,2,2.0
+p_9d34b1db62b04c27,test,subtlety,min,"the most subtle, hard-to-detect nodule",1,0|1,2,2.0
+p_9d34b1db62b04c27,test,texture,max,the most solid nodule,0,0|1,2,4.0
+p_9d34b1db62b04c27,test,texture,min,the most ground-glass / non-solid nodule,1,0|1,2,4.0
+p_4383ccbe9b1711e8,test,malignancy,max,the nodule that looks most likely to be malignant,3,3|4,2,2.0
+p_4383ccbe9b1711e8,test,malignancy,min,the nodule that looks most likely to be benign,4,3|4,2,2.0
+p_4383ccbe9b1711e8,test,lobulation,max,the most lobulated nodule,3,3|4,2,1.0
+p_4383ccbe9b1711e8,test,lobulation,min,the nodule with no lobulation,4,3|4,2,1.0
+p_4383ccbe9b1711e8,test,sphericity,max,the roundest nodule,4,3|4,2,1.0
+p_4383ccbe9b1711e8,test,sphericity,min,the most elongated / linear nodule,3,3|4,2,1.0
+p_b433c99699d2cef0,test,sphericity,min,the most elongated / linear nodule,2,0|1|2,3,1.0
+p_b433c99699d2cef0,test,subtlety,max,"the most obvious, easily-seen nodule",0,0|1|2,3,1.0
+p_e6226f21345e06ff,test,malignancy,max,the nodule that looks most likely to be malignant,0,0|1,2,4.0
+p_e6226f21345e06ff,test,malignancy,min,the nodule that looks most likely to be benign,1,0|1,2,4.0
+p_e6226f21345e06ff,test,spiculation,max,the most spiculated nodule,0,0|1,2,4.0
+p_e6226f21345e06ff,test,spiculation,min,"the nodule with the smoothest, non-spiculated border",1,0|1,2,4.0
+p_e6226f21345e06ff,test,lobulation,max,the most lobulated nodule,0,0|1,2,3.0
+p_e6226f21345e06ff,test,lobulation,min,the nodule with no lobulation,1,0|1,2,3.0
+p_e6226f21345e06ff,test,margin,max,"the nodule with the sharpest, best-defined margin",1,0|1,2,2.5
+p_e6226f21345e06ff,test,margin,min,the nodule with the most poorly-defined margin,0,0|1,2,2.5
+p_e6226f21345e06ff,test,sphericity,max,the roundest nodule,1,0|1,2,1.0
+p_e6226f21345e06ff,test,sphericity,min,the most elongated / linear nodule,0,0|1,2,1.0
+p_c0389c0658ae80d0,test,malignancy,min,the nodule that looks most likely to be benign,0,0|1|2|4|5,5,2.5
+p_071b65813f6ae1c7,test,malignancy,max,the nodule that looks most likely to be malignant,2,1|2,2,1.0
+p_071b65813f6ae1c7,test,malignancy,min,the nodule that looks most likely to be benign,1,1|2,2,1.0
+p_071b65813f6ae1c7,test,lobulation,max,the most lobulated nodule,1,1|2,2,1.0
+p_071b65813f6ae1c7,test,lobulation,min,the nodule with no lobulation,2,1|2,2,1.0
+p_071b65813f6ae1c7,test,margin,max,"the nodule with the sharpest, best-defined margin",2,1|2,2,1.0
+p_071b65813f6ae1c7,test,margin,min,the nodule with the most poorly-defined margin,1,1|2,2,1.0
+p_071b65813f6ae1c7,test,subtlety,max,"the most obvious, easily-seen nodule",2,1|2,2,1.0
+p_071b65813f6ae1c7,test,subtlety,min,"the most subtle, hard-to-detect nodule",1,1|2,2,1.0
+p_f5aaaf44c1121ef4,test,malignancy,max,the nodule that looks most likely to be malignant,1,0|1,2,1.0
+p_f5aaaf44c1121ef4,test,malignancy,min,the nodule that looks most likely to be benign,0,0|1,2,1.0
+p_f5aaaf44c1121ef4,test,margin,max,"the nodule with the sharpest, best-defined margin",1,0|1,2,1.0
+p_f5aaaf44c1121ef4,test,margin,min,the nodule with the most poorly-defined margin,0,0|1,2,1.0
+p_f5aaaf44c1121ef4,test,texture,max,the most solid nodule,0,0|1,2,1.0
+p_f5aaaf44c1121ef4,test,texture,min,the most ground-glass / non-solid nodule,1,0|1,2,1.0
+p_76c1e41e39debb12,test,lobulation,max,the most lobulated nodule,0,0|1,2,1.0
+p_76c1e41e39debb12,test,lobulation,min,the nodule with no lobulation,1,0|1,2,1.0
+p_76c1e41e39debb12,test,sphericity,max,the roundest nodule,1,0|1,2,1.0
+p_76c1e41e39debb12,test,sphericity,min,the most elongated / linear nodule,0,0|1,2,1.0
+p_76c1e41e39debb12,test,subtlety,max,"the most obvious, easily-seen nodule",1,0|1,2,1.0
+p_76c1e41e39debb12,test,subtlety,min,"the most subtle, hard-to-detect nodule",0,0|1,2,1.0
+p_76c1e41e39debb12,test,texture,max,the most solid nodule,0,0|1,2,1.0
+p_76c1e41e39debb12,test,texture,min,the most ground-glass / non-solid nodule,1,0|1,2,1.0
+p_2794ff0cace3ec10,test,malignancy,max,the nodule that looks most likely to be malignant,3,1|2|3,3,1.0
+p_2794ff0cace3ec10,test,lobulation,max,the most lobulated nodule,3,1|2|3,3,1.5
+p_2794ff0cace3ec10,test,lobulation,min,the nodule with no lobulation,1,1|2|3,3,1.0
+p_2794ff0cace3ec10,test,margin,max,"the nodule with the sharpest, best-defined margin",1,1|2|3,3,1.0
+p_2794ff0cace3ec10,test,sphericity,max,the roundest nodule,1,1|2|3,3,1.0
+p_2794ff0cace3ec10,test,subtlety,min,"the most subtle, hard-to-detect nodule",2,1|2|3,3,1.0
+p_65b23bc12591a3a5,test,margin,max,"the nodule with the sharpest, best-defined margin",1,0|1,2,1.0
+p_65b23bc12591a3a5,test,margin,min,the nodule with the most poorly-defined margin,0,0|1,2,1.0
+p_65b23bc12591a3a5,test,sphericity,max,the roundest nodule,1,0|1,2,1.0
+p_65b23bc12591a3a5,test,sphericity,min,the most elongated / linear nodule,0,0|1,2,1.0
+p_65b23bc12591a3a5,test,subtlety,max,"the most obvious, easily-seen nodule",1,0|1,2,2.0
+p_65b23bc12591a3a5,test,subtlety,min,"the most subtle, hard-to-detect nodule",0,0|1,2,2.0
+p_65b23bc12591a3a5,test,texture,max,the most solid nodule,1,0|1,2,3.0
+p_65b23bc12591a3a5,test,texture,min,the most ground-glass / non-solid nodule,0,0|1,2,3.0
+p_dc9ac57b42c35a02,test,malignancy,max,the nodule that looks most likely to be malignant,2,1|2|3,3,1.0
+p_dc9ac57b42c35a02,test,spiculation,max,the most spiculated nodule,2,1|2|3,3,1.5
+p_dc9ac57b42c35a02,test,margin,max,"the nodule with the sharpest, best-defined margin",3,1|2|3,3,1.0
+p_dc9ac57b42c35a02,test,sphericity,max,the roundest nodule,2,1|2|3,3,1.5
+p_dc9ac57b42c35a02,test,subtlety,min,"the most subtle, hard-to-detect nodule",2,1|2|3,3,1.0
+p_d1e78f52b39deb9a,test,malignancy,max,the nodule that looks most likely to be malignant,1,0|1,2,3.0
+p_d1e78f52b39deb9a,test,malignancy,min,the nodule that looks most likely to be benign,0,0|1,2,3.0
+p_d1e78f52b39deb9a,test,spiculation,max,the most spiculated nodule,1,0|1,2,3.0
+p_d1e78f52b39deb9a,test,spiculation,min,"the nodule with the smoothest, non-spiculated border",0,0|1,2,3.0
+p_d1e78f52b39deb9a,test,lobulation,max,the most lobulated nodule,1,0|1,2,1.0
+p_d1e78f52b39deb9a,test,lobulation,min,the nodule with no lobulation,0,0|1,2,1.0
+p_d1e78f52b39deb9a,test,margin,max,"the nodule with the sharpest, best-defined margin",0,0|1,2,2.0
+p_d1e78f52b39deb9a,test,margin,min,the nodule with the most poorly-defined margin,1,0|1,2,2.0
+p_d1e78f52b39deb9a,test,sphericity,max,the roundest nodule,0,0|1,2,2.0
+p_d1e78f52b39deb9a,test,sphericity,min,the most elongated / linear nodule,1,0|1,2,2.0
+p_d1e78f52b39deb9a,test,subtlety,max,"the most obvious, easily-seen nodule",1,0|1,2,1.0
+p_d1e78f52b39deb9a,test,subtlety,min,"the most subtle, hard-to-detect nodule",0,0|1,2,1.0
+p_2207420962c2d9cf,test,malignancy,max,the nodule that looks most likely to be malignant,0,0|1,2,3.0
+p_2207420962c2d9cf,test,malignancy,min,the nodule that looks most likely to be benign,1,0|1,2,3.0
+p_2207420962c2d9cf,test,margin,max,"the nodule with the sharpest, best-defined margin",1,0|1,2,1.0
+p_2207420962c2d9cf,test,margin,min,the nodule with the most poorly-defined margin,0,0|1,2,1.0
+p_e3c1f631242bdbc1,test,malignancy,max,the nodule that looks most likely to be malignant,1,0|1,2,2.5
+p_e3c1f631242bdbc1,test,malignancy,min,the nodule that looks most likely to be benign,0,0|1,2,2.5
+p_e3c1f631242bdbc1,test,margin,max,"the nodule with the sharpest, best-defined margin",0,0|1,2,1.5
+p_e3c1f631242bdbc1,test,margin,min,the nodule with the most poorly-defined margin,1,0|1,2,1.5
+p_e3c1f631242bdbc1,test,texture,max,the most solid nodule,0,0|1,2,1.0
+p_e3c1f631242bdbc1,test,texture,min,the most ground-glass / non-solid nodule,1,0|1,2,1.0
+p_5569945df5f68e46,test,sphericity,max,the roundest nodule,1,0|1,2,1.0
+p_5569945df5f68e46,test,sphericity,min,the most elongated / linear nodule,0,0|1,2,1.0
+p_5569945df5f68e46,test,subtlety,max,"the most obvious, easily-seen nodule",0,0|1,2,1.0
+p_5569945df5f68e46,test,subtlety,min,"the most subtle, hard-to-detect nodule",1,0|1,2,1.0
+p_5569945df5f68e46,test,texture,max,the most solid nodule,1,0|1,2,1.0
+p_5569945df5f68e46,test,texture,min,the most ground-glass / non-solid nodule,0,0|1,2,1.0
+p_d374eb0eb0cea2f1,test,malignancy,max,the nodule that looks most likely to be malignant,2,0|2|3,3,1.0
+p_d374eb0eb0cea2f1,test,spiculation,max,the most spiculated nodule,2,0|2|3,3,2.0
+p_d374eb0eb0cea2f1,test,spiculation,min,"the nodule with the smoothest, non-spiculated border",3,0|2|3,3,1.0
+p_d374eb0eb0cea2f1,test,lobulation,max,the most lobulated nodule,2,0|2|3,3,1.0
+p_d374eb0eb0cea2f1,test,sphericity,min,the most elongated / linear nodule,2,0|2|3,3,1.0
+p_d374eb0eb0cea2f1,test,subtlety,min,"the most subtle, hard-to-detect nodule",3,0|2|3,3,2.0
+p_d374eb0eb0cea2f1,test,texture,min,the most ground-glass / non-solid nodule,3,0|2|3,3,1.0
+p_4f0b2abe38c038e0,test,malignancy,min,the nodule that looks most likely to be benign,0,0|1|2|4|5,5,1.5
+p_5903a8e135bb498e,test,margin,min,the nodule with the most poorly-defined margin,2,0|1|2,3,1.0
+p_5903a8e135bb498e,test,sphericity,min,the most elongated / linear nodule,2,0|1|2,3,1.0
+p_5903a8e135bb498e,test,subtlety,min,"the most subtle, hard-to-detect nodule",2,0|1|2,3,1.0
+p_3b1f8d2a87a84524,test,lobulation,max,the most lobulated nodule,4,1|4,2,2.0
+p_3b1f8d2a87a84524,test,lobulation,min,the nodule with no lobulation,1,1|4,2,2.0
+p_e72f0f846193f848,test,malignancy,max,the nodule that looks most likely to be malignant,2,0|2,2,3.0
+p_e72f0f846193f848,test,malignancy,min,the nodule that looks most likely to be benign,0,0|2,2,3.0
+p_e72f0f846193f848,test,spiculation,max,the most spiculated nodule,0,0|2,2,1.0
+p_e72f0f846193f848,test,spiculation,min,"the nodule with the smoothest, non-spiculated border",2,0|2,2,1.0
+p_e72f0f846193f848,test,lobulation,max,the most lobulated nodule,0,0|2,2,2.0
+p_e72f0f846193f848,test,lobulation,min,the nodule with no lobulation,2,0|2,2,2.0
+p_e72f0f846193f848,test,margin,max,"the nodule with the sharpest, best-defined margin",0,0|2,2,2.5
+p_e72f0f846193f848,test,margin,min,the nodule with the most poorly-defined margin,2,0|2,2,2.5
+p_e72f0f846193f848,test,sphericity,max,the roundest nodule,0,0|2,2,2.0
+p_e72f0f846193f848,test,sphericity,min,the most elongated / linear nodule,2,0|2,2,2.0
+p_e72f0f846193f848,test,texture,max,the most solid nodule,0,0|2,2,1.0
+p_e72f0f846193f848,test,texture,min,the most ground-glass / non-solid nodule,2,0|2,2,1.0
+p_c2f10805c0672aab,test,malignancy,max,the nodule that looks most likely to be malignant,0,0|2|3,3,1.0
+p_c2f10805c0672aab,test,malignancy,min,the nodule that looks most likely to be benign,3,0|2|3,3,1.5
+p_c2f10805c0672aab,test,spiculation,max,the most spiculated nodule,3,0|2|3,3,2.5
+p_c2f10805c0672aab,test,lobulation,min,the nodule with no lobulation,2,0|2|3,3,2.0
+p_c2f10805c0672aab,test,sphericity,min,the most elongated / linear nodule,0,0|2|3,3,1.0
+p_c2f10805c0672aab,test,subtlety,min,"the most subtle, hard-to-detect nodule",2,0|2|3,3,3.5
+p_5e3d2653ff8e4e10,test,sphericity,max,the roundest nodule,1,0|1,2,1.0
+p_5e3d2653ff8e4e10,test,sphericity,min,the most elongated / linear nodule,0,0|1,2,1.0
+p_a78eb2928dfe00f6,test,malignancy,max,the nodule that looks most likely to be malignant,2,0|2|3,3,2.0
+p_a78eb2928dfe00f6,test,malignancy,min,the nodule that looks most likely to be benign,0,0|2|3,3,1.0
+p_a78eb2928dfe00f6,test,spiculation,max,the most spiculated nodule,2,0|2|3,3,3.0
+p_a78eb2928dfe00f6,test,lobulation,min,the nodule with no lobulation,0,0|2|3,3,2.0
+p_a78eb2928dfe00f6,test,margin,max,"the nodule with the sharpest, best-defined margin",0,0|2|3,3,1.0
+p_a78eb2928dfe00f6,test,margin,min,the nodule with the most poorly-defined margin,2,0|2|3,3,1.0
+p_a78eb2928dfe00f6,test,subtlety,max,"the most obvious, easily-seen nodule",2,0|2|3,3,1.0
+p_ec7e83db1bc68aa6,test,sphericity,max,the roundest nodule,0,0|4|5,3,1.0
+p_ec7e83db1bc68aa6,test,subtlety,min,"the most subtle, hard-to-detect nodule",0,0|4|5,3,1.0
+p_be0660f26f158ae8,test,malignancy,max,the nodule that looks most likely to be malignant,1,0|1,2,3.0
+p_be0660f26f158ae8,test,malignancy,min,the nodule that looks most likely to be benign,0,0|1,2,3.0
+p_be0660f26f158ae8,test,spiculation,max,the most spiculated nodule,1,0|1,2,2.0
+p_be0660f26f158ae8,test,spiculation,min,"the nodule with the smoothest, non-spiculated border",0,0|1,2,2.0
+p_be0660f26f158ae8,test,lobulation,max,the most lobulated nodule,1,0|1,2,2.0
+p_be0660f26f158ae8,test,lobulation,min,the nodule with no lobulation,0,0|1,2,2.0
+p_be0660f26f158ae8,test,sphericity,max,the roundest nodule,1,0|1,2,1.0
+p_be0660f26f158ae8,test,sphericity,min,the most elongated / linear nodule,0,0|1,2,1.0
+p_be0660f26f158ae8,test,subtlety,max,"the most obvious, easily-seen nodule",1,0|1,2,2.0
+p_be0660f26f158ae8,test,subtlety,min,"the most subtle, hard-to-detect nodule",0,0|1,2,2.0
+p_80cd1c64effe0358,test,malignancy,min,the nodule that looks most likely to be benign,0,0|1|2,3,1.5
+p_80cd1c64effe0358,test,spiculation,min,"the nodule with the smoothest, non-spiculated border",1,0|1|2,3,1.0
+p_80cd1c64effe0358,test,lobulation,min,the nodule with no lobulation,0,0|1|2,3,1.5
+p_80cd1c64effe0358,test,margin,min,the nodule with the most poorly-defined margin,2,0|1|2,3,1.0
+p_80cd1c64effe0358,test,sphericity,max,the roundest nodule,0,0|1|2,3,1.5
+p_80cd1c64effe0358,test,texture,min,the most ground-glass / non-solid nodule,0,0|1|2,3,1.5
