@@ -2,6 +2,8 @@
 
 Reproduction code for **Selection, Measurement, Trust: A Stage-Wise Framework for Query-Conditioned Multi-Lesion Measurement**.
 
+Published at **MMAsia 2026** · [Paper / DOI: 10.1145/3862739.3863329](https://doi.org/10.1145/3862739.3863329)
+
 SMT separates query-conditioned lesion **selection**, tool-based diameter **measurement**, and selective reporting (**trust**). The evaluation unit is a physical nodule, not an individual reader annotation.
 
 ## Quick reproduction — no API key, GPU or images
